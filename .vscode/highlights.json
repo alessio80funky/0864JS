@@ -1,1 +1,144 @@
-{}
+{
+  "file:///c%3A/Users/kazuo/OneDrive/%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97/0864JS/javascript1/script.js": [
+    {
+      "id": "1",
+      "text": "window",
+      "color": "#0000FF55",
+      "comment": "object",
+      "position": {
+        "start": 4,
+        "end": 10
+      }
+    },
+    {
+      "id": "2",
+      "text": "alert",
+      "color": "#00CC0055",
+      "comment": "method",
+      "position": {
+        "start": 11,
+        "end": 16
+      }
+    },
+    {
+      "id": "3",
+      "text": "(\"hello world\")",
+      "color": "#FF000055",
+      "comment": "parameter",
+      "position": {
+        "start": 16,
+        "end": 31
+      }
+    },
+    {
+      "id": "4",
+      "text": "オブジェクト",
+      "color": "#0000FF55",
+      "position": {
+        "start": 38,
+        "end": 44
+      }
+    },
+    {
+      "id": "5",
+      "text": "メソッド",
+      "color": "#00CC0055",
+      "position": {
+        "start": 45,
+        "end": 49
+      }
+    },
+    {
+      "id": "6",
+      "text": "(\"パラメーター\")",
+      "color": "#FF000055",
+      "position": {
+        "start": 49,
+        "end": 59
+      }
+    },
+    {
+      "id": "7",
+      "text": "オブジェクト　ー＞　命令対象物",
+      "color": "#0000FF55",
+      "position": {
+        "start": 65,
+        "end": 80
+      }
+    },
+    {
+      "id": "13",
+      "text": "//メソッド　ー＞　オブジェクトを操作するもの",
+      "color": "#00CC0055",
+      "position": {
+        "start": 250,
+        "end": 273
+      }
+    },
+    {
+      "id": "10",
+      "text": "\r\n",
+      "color": "#7d34eb",
+      "position": {
+        "start": 291,
+        "end": 293
+      }
+    },
+    {
+      "id": "12",
+      "text": "\r\n\r\n",
+      "color": "#0000FF55",
+      "position": {
+        "start": 339,
+        "end": 342
+      }
+    },
+    {
+      "id": "9",
+      "text": "\r\n\r\n//パラメータ　ー＞　操",
+      "color": "#FF000055",
+      "position": {
+        "start": 363,
+        "end": 379
+      }
+    },
+    {
+      "id": "14",
+      "text": "//プロパティ　ー＞　対象物の情報を指定して、情報を取得するもの　",
+      "color": "#7d34eb",
+      "position": {
+        "start": 293,
+        "end": 326
+      }
+    },
+    {
+      "id": "15",
+      "text": "textContent",
+      "color": "#7d34eb",
+      "position": {
+        "start": 351,
+        "end": 362
+      }
+    },
+    {
+      "id": "16",
+      "text": " text",
+      "color": "#0000FF55",
+      "position": {
+        "start": 345,
+        "end": 350
+      }
+    }
+  ],
+  "file:///c%3A/Users/kazuo/OneDrive/%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97/0864JS/javascript1/index.html": [
+    {
+      "id": "1",
+      "text": "<script src=\"./script.js\"></script> ",
+      "color": "#00CC0055",
+      "position": {
+        "start": 250,
+        "end": 286
+      }
+    }
+  ]
+}
