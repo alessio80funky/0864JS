@@ -1,0 +1,22 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    padding: 30px;
+    background-color: burlywood;
+}
+
+input,button{
+    padding: 8px;
+    font-size: 14px;
+    margin: 10px;
+}
+
+button{
+    border-radius: 14px;
+    color: white;
+    cursor: pointer;
+    background-color: chocolate;
+}
+
+button:hover{
+    background-color: rgb(243, 141, 69);
+}
