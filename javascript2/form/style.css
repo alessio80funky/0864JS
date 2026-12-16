@@ -20,3 +20,14 @@ button{
 button:hover{
     background-color: rgb(243, 141, 69);
 }
+
+.form{
+    background-color: aliceblue;
+    place-items: center;
+    display: grid;
+    border-radius: 20px;
+}
+
+.result{
+    font-size: 30px;
+}
