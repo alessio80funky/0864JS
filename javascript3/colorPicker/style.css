@@ -1,0 +1,16 @@
+body{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    background-color: #000;
+}
+
+.picker{
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    width: 150px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+}
