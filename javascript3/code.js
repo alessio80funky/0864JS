@@ -110,8 +110,6 @@ console.log(z || w);//true
 console.log(!true);//false
 console.log(!false);//true
 
-//反復型（繰り返し処理）
-
 
 let age = 5;
 let isStudent = false;
