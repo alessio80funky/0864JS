@@ -1,1 +1,22 @@
-{}
+{
+  "file:///c%3A/Users/kazuo/OneDrive/%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97/0864JS/javascript5/slider/index.html": [
+    {
+      "id": "1",
+      "text": "\r\n",
+      "color": "#00CC0055",
+      "position": {
+        "start": 688,
+        "end": 690
+      }
+    },
+    {
+      "id": "2",
+      "text": "<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css\">\r\n    <link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css\">\r\n    <link rel=\"stylesheet\" href=\"./style.css\">\r\n    <script src=\"https://code.jquery.com/jquery-3.8.0.min.js\" integrity=\"sha256-Qsm+tn0R947bY3ltDZv7B00PwaILR61y/Lf7Dz3Gpv4=\" crossorigin=\"anonymous\"></script>\r\n    <script src=\"https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js\"></script>",
+      "color": "#00CC0055",
+      "position": {
+        "start": 177,
+        "end": 688
+      }
+    }
+  ]
+}

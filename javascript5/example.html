@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jquery</title>
+    <script src="https://code.jquery.com/jquery-3.8.0.min.js" integrity="sha256-Qsm+tn0R947bY3ltDZv7B00PwaILR61y/Lf7Dz3Gpv4=" crossorigin="anonymous"></script>
+</head>
+<body>
+    
+    <script>
+        //基本文法
+
+        //$("セレクタ").メソッド("パラメータ")
+
+        document.querySelector("#msg").style.color = "red";
+
+        $("#msg").css("color","red");
+
+    //=========================================//
+
+        //  イベント処理
+
+    function say_Hello(){
+             //命令
+        }
+       //通常のjavascript     
+       document.querySelector("#msg").addEventListener("click", say_Hello);
+
+       //jquerｙとjavascriptを組み合わせたやりかた
+       $("#msg").on("click", say_Hello);
+
+
+    //jquery
+    $("#msg").on("click", function(){
+        //命令
+    })
+
+$("div#d1").hover(function() {
+    $("#msg").text("Hello!") })
+
+//js
+document.querySelector("#msg").textContent = "Hello!"
+//jQuery
+ $("#msg").text("Hello!")
+
+//=========================================//
+
+        //jqueryの関数
+
+        $(function(){
+            //命令
+        });
+
+        jQuery(function($){
+            //命令
+        })
+
+        //javascriptの関数
+        function sayHello(){
+             //命令
+        }
+            
+        sayHello();
+
+    </script>
+</body>
+</html>
